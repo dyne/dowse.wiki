@@ -9,14 +9,14 @@ No, you are not.
 
 Navigating this Internet of Things is extremely difficult. Everything is invisible.
 
-The Dowse box gives you back control. Dowse is free and open source software. There is no big company behind it. By installing the Dowse box you will get insight down to the network layer of what is actually going on in your home. Who is talking to who, what, where and when? You can see which device connects to which company and you can turn that communication off. Or allow it.
+The Dowse box gives you back control. Dowse is free and open source software. There is no big company behind it. By installing the Dowse box you will get insight down to the network layer of what is actually going on in your home. Who is talking to who, what, where and when? You can see which device connects to which company and you can turn that communication off. Or allow it.
 
-We call it an Awareness Box. You will be aware of the invisible world surrounding you and your famlly.
+We call it an Awareness Box. You will be aware of the invisible world surrounding you and your famlly.
 To us, this is the first step. Dowse is building a community of developers who will create modules allowing you to safely and securely share your data with whomever you want. After all there are a lot of pros about getting insight into your own behavior, your family’s and your home as a companion. Yet the control should stay with you. You will share if you know what you are really sharing.
 
 Dowse project is being developed with support from SIDN fonds and nlnet in the Nederlands.
 
-Has being developed by dyne.org,  a non-profit foundation and free software foundry with more than 10 years of expertise in developing tools and narratives for community empowerment.
+Has being developed by dyne.org,  a non-profit foundation and free software foundry with more than 10 years of expertise in developing tools and narratives for community empowerment.
 
 
 # Notes for Dowse workshops, install setup and materials
@@ -38,7 +38,7 @@ Thanks to Christian Siever, PingAV crew and all guys and galls from Dortmund.
 - a MicroSD card with at least 4GB capacity, class 10
 - the Dowse image file from http://www.dowse.eu/ 
    - until a new file is up, with due fixes you can take it from the following link. 
-This is the image that Jaromil gave out at the workshop on September 27: https://www.khm.de/~sievers/devuan_dowse_raspi2.img )
+This is the image that Jaromil gave out at the workshop on September 27 2017: https://www.khm.de/~sievers/devuan_dowse_raspi2.zip )
 
 - use your computer to clone the image onto the SD card (instructions here https://duckduckgo.com/?q=clone+raspberry+sd+card)
 - put the SD card into your Raspberry Pi
@@ -47,12 +47,12 @@ This is the image that Jaromil gave out at the workshop on September 27: https:/
 - connect it to power to boot it up
 - Dowse should now be running!
 
-- Log into your home router/access point. Instructions can be found online if confused. 
+- Log into your home router/access point's web interface. Instructions can be found online if confused. 
 - disable DHCP (also for IPv6 if that is on in your case, as apparently Windows 10 uses IPv6 for DNS)
 
 
-- The router will give you the Dowse box's IP address. With the default SD card image Dowse takes its IP via DHCP
-- Use that to SSH into your Dowse box, i.e. with ssh root@192.168.0.1 
+- The router will give you the Dowse box's IP address. With the default Raspberry image Dowse takes its IP via DHCP
+- Use that to SSH into your Dowse box, i.e. with ssh root@192.168.0.2 
 - set up a static IP address for your dowse box (edit /etc/network/interfaces). After all, you have disabled the router's DHCP, so if you ever reboot the Dowse box (your new DHCP server), it will want to know which IP it should have. 
 
 There are two users set up, root and dowse. The default password for root is toor, for the user dowse it is dowse. Log in as dowse to go straight to the interactive Dowse console.
@@ -76,6 +76,7 @@ dig 10.0.1.10 dowse.it
 ## Troubleshooting
 - Dowse runs your DHCP. If it fails, try to disable the DHCP on your router
 - Check if there is a separate DHCPv6 that might cause IPv6 resolving issues (Windows 10 uses IPv6 for DNS)
+- check and edit /etc/dowse/settings
 
 
 # How to start OSC
