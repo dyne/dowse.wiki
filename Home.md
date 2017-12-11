@@ -36,9 +36,7 @@ Thanks to Christian Siever, PingAV crew and all guys and galls from Dortmund.
 - a Raspberry Pi (version 2 or 3)
 - a power supply with at least 2A power (the Raspberry Pi 3 needs 2.5A) and a Micro-USB connector
 - a MicroSD card with at least 4GB capacity, class 10
-- the Dowse image file from http://www.dowse.eu/ 
-   - until a new file is up, with due fixes you can take it from the following link. 
-This is the image that Jaromil gave out at the workshop on September 27 2017: https://www.khm.de/~sievers/devuan_dowse_raspi2.zip )
+- the Dowse image file from http://www.dowse.eu/
 
 - use your computer to clone the image onto the SD card (instructions here https://duckduckgo.com/?q=clone+raspberry+sd+card)
 - put the SD card into your Raspberry Pi
