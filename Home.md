@@ -24,7 +24,7 @@ Has being developed by dyne.org,  a non-profit foundation and free software foun
 Thanks to Christian Siever, PingAV crew and all guys and galls from Dortmund.
 
 ## Dowse
-- Web site is www.dowse.eu
+- Web site is dyne.org/dowse
 - Dyne is spelled as here; our website is www.dyne.org
 - irc channel is irc.dyne.org #dowse, feel welcome also to join in via https://irc.dyne.org
 - fredd email is fredd@dyne.org
@@ -36,7 +36,7 @@ Thanks to Christian Siever, PingAV crew and all guys and galls from Dortmund.
 - a Raspberry Pi (version 2 or 3)
 - a power supply with at least 2A power (the Raspberry Pi 3 needs 2.5A) and a Micro-USB connector
 - a MicroSD card with at least 4GB capacity, class 10
-- the Dowse image file from http://www.dowse.eu/
+- the Dowse image file from http://dyne.org/dowse
 
 - use your computer to clone the image onto the SD card (instructions here https://duckduckgo.com/?q=clone+raspberry+sd+card)
 - put the SD card into your Raspberry Pi
